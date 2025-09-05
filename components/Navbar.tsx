@@ -23,7 +23,7 @@ export default function Navbar() {
 
     return (
         <>
-            <header className='flex justify-between items-center relative max-w-7xl mx-auto w-full py-4'>
+            <header className='flex justify-between items-center relative max-w-7xl mx-auto w-full py-4 px-6'>
                 <Image
                     src='/logo.png'
                     alt='Alvipicks logo'

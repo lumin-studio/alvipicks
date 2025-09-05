@@ -123,3 +123,9 @@ body {
         @apply bg-background text-foreground;
     }
 }
+
+.bg-hero {
+    background: linear-gradient(0deg, #0003, #0003), url('/hero-bg.jpg') #d3d3d3 50% no-repeat;
+    background-size: cover;
+    background-position: center;
+}
