@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Lato } from 'next/font/google';
 import './globals.css';
+import Navbar from '@/components/Navbar';
 
 const lato = Lato({
     variable: '--font-lato',
@@ -20,7 +21,10 @@ export default function RootLayout({
 }>) {
     return (
         <html lang='en'>
-            <body className={`${lato.variable} antialiased`}>{children}</body>
+            <body className={`${lato.variable} antialiased`}>
+                <Navbar />
+                {children}
+            </body>
         </html>
     );
 }
