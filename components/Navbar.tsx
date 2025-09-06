@@ -39,11 +39,11 @@ export default function Navbar() {
                     <Link href='#services' className={linkClasses}>
                         Services
                     </Link>
-                    <Link href='#about' className={linkClasses}>
-                        About
-                    </Link>
                     <Link href='#process' className={linkClasses}>
                         How It Works
+                    </Link>
+                    <Link href='#testimonials' className={linkClasses}>
+                        Testimonials
                     </Link>
                 </nav>
 
@@ -96,8 +96,8 @@ export default function Navbar() {
                         <Link href='#services' className={mobileLinkClasses} onClick={closeMobileMenu}>
                             Services
                         </Link>
-                        <Link href='#about' className={mobileLinkClasses} onClick={closeMobileMenu}>
-                            About
+                        <Link href='#testimonials' className={mobileLinkClasses} onClick={closeMobileMenu}>
+                            Testimonials
                         </Link>
                         <Link href='#process' className={mobileLinkClasses} onClick={closeMobileMenu}>
                             How It Works
