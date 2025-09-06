@@ -1,0 +1,116 @@
+import { Facebook, Instagram, Mail, Phone } from 'lucide-react';
+import { Separator } from '@/components/ui/separator';
+import logoImage from '@/public/logo.png';
+import Image from 'next/image';
+
+export function Footer() {
+    const currentYear = new Date().getFullYear();
+
+    const quickLinks = [
+        { name: 'Services', href: '#services' },
+        { name: 'How it Works', href: '#processes' },
+        { name: 'Testimonials', href: '#testimonials' },
+        { name: 'Contact Us', href: '#contact' },
+    ];
+
+    const support = [{ name: 'Privacy Policy', href: '#privacy' }];
+
+    const socialLinks = [
+        { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/share/1CXS664WxH/?mibextid=wwXIfr' },
+        { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/alvipicks.transport' },
+    ];
+
+    return (
+        <footer className='bg-slate-800 text-white mt-16'>
+            <div className='relative max-w-7xl mx-auto w-full py-4 px-6'>
+                {/* Main Footer Content */}
+                <div className='py-16'>
+                    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
+                        {/* Company Info */}
+                        <div className='lg:col-span-1'>
+                            <div className='mb-6'>
+                                <Image src={logoImage} alt='Alvipicks Logo' className='h-12 w-auto filter' />
+                            </div>
+                            <p className='text-gray-300 mb-6 leading-relaxed'>Anything you need, Anything you don't.</p>
+
+                            {/* Contact Info */}
+                            <div className='space-y-3'>
+                                <div className='flex items-center space-x-3'>
+                                    <Phone className='h-4 w-4 text-primary' />
+                                    <a className='text-gray-300' href='tel:019125944'>
+                                        01 912 5944
+                                    </a>
+                                </div>
+                                <div className='flex items-center space-x-3'>
+                                    <Mail className='h-4 w-4 text-primary' />
+                                    <a className='text-gray-300' href='mailto:info@alvipicks.com'>
+                                        info@alvipicks.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Quick Links */}
+                        <div>
+                            <h3 className='text-lg font-semibold mb-6'>Quick Links</h3>
+                            <ul className='space-y-3'>
+                                {quickLinks.map((link, index) => (
+                                    <li key={index}>
+                                        <a
+                                            href={link.href}
+                                            className='text-gray-300 hover:text-primary transition-colors'>
+                                            {link.name}
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+
+                        {/* Support */}
+                        <div>
+                            <h3 className='text-lg font-semibold mb-6'>Support</h3>
+                            <ul className='space-y-3'>
+                                {support.map((item, index) => (
+                                    <a
+                                        key={index}
+                                        href={item.href}
+                                        className='text-gray-300 hover:text-primary transition-colors'>
+                                        {item.name}
+                                    </a>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <Separator className='bg-slate-600' />
+
+                {/* Bottom Footer */}
+                <div className='py-8'>
+                    <div className='flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0'>
+                        {/* Copyright */}
+                        <div className='text-gray-300 text-sm'>
+                            © {currentYear} Alvipicks. All rights reserved. | Powered by excellence in logistics.
+                        </div>
+
+                        {/* Social Links */}
+                        <div className='flex space-x-4'>
+                            {socialLinks.map((social, index) => {
+                                const IconComponent = social.icon;
+                                return (
+                                    <a key={index} href={social.href}>
+                                        <button
+                                            className='cursor-pointer w-10 h-10 bg-slate-700 hover:bg-primary rounded-full flex items-center justify-center transition-colors'
+                                            aria-label={social.name}>
+                                            <IconComponent className='h-4 w-4' />
+                                        </button>
+                                    </a>
+                                );
+                            })}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    );
+}
