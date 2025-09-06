@@ -69,7 +69,7 @@ const itemVariants: Variants = {
 export default function WhyUs() {
     return (
         <motion.section
-            className='flex flex-col md:flex-row w-full items-center justify-between gap-16'
+            className='flex flex-col md:flex-row w-full items-center justify-between gap-16 py-4'
             initial='hidden'
             whileInView='visible'
             viewport={{ once: true, amount: 0.3 }}>
@@ -78,7 +78,7 @@ export default function WhyUs() {
             </motion.div>
             <div className='text-center flex flex-col items-center md:items-start gap-10'>
                 <motion.h2
-                    className='text-3xl md:text-5xl font-bold text-center lg:text-left'
+                    className='text-3xl md:text-5xl text-gray-900 font-bold text-center lg:text-left'
                     initial='hidden'
                     whileInView='visible'
                     viewport={{ once: true, amount: 0.3 }}

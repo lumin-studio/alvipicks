@@ -63,8 +63,8 @@ function ProcessItem({ title, description, image }: ProcessItemProps) {
 
 export default function Processes() {
     return (
-        <section id='processes' className='flex flex-col gap-[60px]'>
-            <h2 className='text-3xl md:text-5xl font-bold text-center'>How does Alvipicks work?</h2>
+        <section id='processes' className='flex flex-col gap-[60px] py-4'>
+            <h2 className='text-3xl md:text-5xl text-gray-900 font-bold text-center'>How does Alvipicks work?</h2>
             <motion.div
                 className='grid grid-cols-1 md:grid-cols-3 gap-[100px] items-center'
                 variants={containerVariants}
