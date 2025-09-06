@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Lato } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
+import { Toaster } from 'sonner';
 
 const lato = Lato({
     variable: '--font-lato',
@@ -24,6 +25,7 @@ export default function RootLayout({
             <body className={`${lato.variable} antialiased`}>
                 <Navbar />
                 <main className='max-w-7xl mx-auto w-full flex flex-col gap-10 md:gap-[120px] px-6'>{children}</main>
+                <Toaster position='top-right' richColors />
             </body>
         </html>
     );

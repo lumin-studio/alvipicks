@@ -3,6 +3,7 @@ import Services from './_sections/Services';
 import WhyUs from './_sections/WhyUs';
 import Processes from './_sections/Processes';
 import Testimonials from './_sections/Testimonials';
+import { ContactForm } from './_sections/Contact';
 
 export default function Home() {
     return (
@@ -12,6 +13,7 @@ export default function Home() {
             <Services />
             <Processes />
             <Testimonials />
+            <ContactForm />
         </>
     );
 }
