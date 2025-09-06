@@ -51,7 +51,9 @@ export default function Navbar() {
 
                 {/* Desktop Contact Button */}
                 <Link href='#contact'>
-                    <Button className='hidden md:block text-white'>Contact Us</Button>
+                    <Button size='lg' className='hidden md:block text-white'>
+                        Contact Us
+                    </Button>
                 </Link>
 
                 {/* Mobile Menu Button */}

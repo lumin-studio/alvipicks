@@ -61,11 +61,13 @@ export default function HeroSection() {
                 Anything you need, Anything you don&apos;t
             </motion.p>
 
-            <motion.div variants={buttonVariants}>
+            <motion.div variants={buttonVariants} className='w-full md:w-auto'>
                 <motion.div whileHover='hover' whileTap='tap' variants={buttonVariants}>
-                    <Button className='text-md' size='lg'>
-                        Get Started
-                    </Button>
+                    <a href='#contact'>
+                        <Button className='text-md md:py-5 md:px-14' size='lg'>
+                            Get Started
+                        </Button>
+                    </a>
                 </motion.div>
             </motion.div>
         </motion.section>
