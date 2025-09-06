@@ -7,13 +7,13 @@ export function Footer() {
     const currentYear = new Date().getFullYear();
 
     const quickLinks = [
-        { name: 'Services', href: '#services' },
-        { name: 'How it Works', href: '#processes' },
-        { name: 'Testimonials', href: '#testimonials' },
-        { name: 'Contact Us', href: '#contact' },
+        { name: 'Services', href: '/#services' },
+        { name: 'How it Works', href: '/#processes' },
+        { name: 'Testimonials', href: '/#testimonials' },
+        { name: 'Contact Us', href: '/#contact' },
     ];
 
-    const support = [{ name: 'Privacy Policy', href: '#privacy' }];
+    const support = [{ name: 'Privacy Policy', href: '/privacy-policy' }];
 
     const socialLinks = [
         { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/share/1CXS664WxH/?mibextid=wwXIfr' },

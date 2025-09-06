@@ -38,19 +38,19 @@ export default function Navbar() {
 
                 {/* Desktop Navigation */}
                 <nav className='hidden md:flex gap-6 md:gap-8'>
-                    <Link href='#services' className={linkClasses}>
+                    <Link href='/#services' className={linkClasses}>
                         Services
                     </Link>
-                    <Link href='#processes' className={linkClasses}>
+                    <Link href='/#processes' className={linkClasses}>
                         How It Works
                     </Link>
-                    <Link href='#testimonials' className={linkClasses}>
+                    <Link href='/#testimonials' className={linkClasses}>
                         Testimonials
                     </Link>
                 </nav>
 
                 {/* Desktop Contact Button */}
-                <Link href='#contact'>
+                <Link href='/#contact'>
                     <Button size='lg' className='hidden md:block text-white'>
                         Contact Us
                     </Button>
@@ -101,20 +101,20 @@ export default function Navbar() {
 
                     {/* Navigation Links */}
                     <div className='space-y-2 mt-8'>
-                        <Link href='#services' className={mobileLinkClasses} onClick={closeMobileMenu}>
+                        <Link href='/#services' className={mobileLinkClasses} onClick={closeMobileMenu}>
                             Services
                         </Link>
-                        <Link href='#processes' className={mobileLinkClasses} onClick={closeMobileMenu}>
+                        <Link href='/#processes' className={mobileLinkClasses} onClick={closeMobileMenu}>
                             How It Works
                         </Link>
-                        <Link href='#testimonials' className={mobileLinkClasses} onClick={closeMobileMenu}>
+                        <Link href='/#testimonials' className={mobileLinkClasses} onClick={closeMobileMenu}>
                             Testimonials
                         </Link>
                     </div>
 
                     {/* Mobile Contact Button */}
                     <div className='pt-6 border-t border-border'>
-                        <Link href='#contact'>
+                        <Link href='/#contact'>
                             <Button className='w-full text-white' onClick={closeMobileMenu}>
                                 Contact Us
                             </Button>
