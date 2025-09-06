@@ -13,7 +13,8 @@ const lato = Lato({
 
 export const metadata: Metadata = {
     title: 'Alvipicks',
-    description: 'Alvipicks',
+    description:
+        'Reliable shipping solutions, comprehensive logistics management, our team is here to help you find the perfect solution.',
 };
 
 export default function RootLayout({
