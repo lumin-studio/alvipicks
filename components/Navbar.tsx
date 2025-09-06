@@ -24,15 +24,17 @@ export default function Navbar() {
     return (
         <>
             <header className='flex justify-between items-center relative max-w-7xl mx-auto w-full py-4 px-6'>
-                <Image
-                    src='/logo.png'
-                    alt='Alvipicks logo'
-                    className='w-[80px] md:w-[100px]'
-                    width={100}
-                    height={100}
-                    sizes='(max-width: 768px) 80px, 100px'
-                    priority
-                />
+                <Link href='/'>
+                    <Image
+                        src='/logo.png'
+                        alt='Alvipicks logo'
+                        className='w-[80px] md:w-[100px]'
+                        width={100}
+                        height={100}
+                        sizes='(max-width: 768px) 80px, 100px'
+                        priority
+                    />
+                </Link>
 
                 {/* Desktop Navigation */}
                 <nav className='hidden md:flex gap-6 md:gap-8'>
@@ -80,7 +82,9 @@ export default function Navbar() {
                 }`}>
                 <div className='flex flex-col p-6 space-y-4'>
                     <div className='flex justify-between items-center'>
-                        <Image src='/logo.png' alt='Alvipicks logo' width={70} height={70} />
+                        <Link href='/'>
+                            <Image src='/logo.png' alt='Alvipicks logo' width={70} height={70} />
+                        </Link>
 
                         <button
                             onClick={closeMobileMenu}

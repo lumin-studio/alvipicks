@@ -1,6 +1,7 @@
 'use client';
 
 import { Button } from '@/components/ui/button';
+import { itemVariants } from '@/lib/constants';
 import { motion, type Variants } from 'framer-motion';
 
 const containerVariants: Variants = {
@@ -12,25 +13,6 @@ const containerVariants: Variants = {
             ease: 'easeOut',
             staggerChildren: 0.2,
             delayChildren: 0.1,
-        },
-    },
-};
-
-const itemVariants: Variants = {
-    hidden: {
-        opacity: 0,
-        y: 30,
-        scale: 0.95,
-    },
-    visible: {
-        opacity: 1,
-        y: 0,
-        scale: 1,
-        transition: {
-            type: 'spring',
-            stiffness: 100,
-            damping: 15,
-            mass: 1,
         },
     },
 };
