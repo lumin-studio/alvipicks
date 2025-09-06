@@ -35,7 +35,7 @@ function ServiceItem({ title, description, image, isReverse = false }: ServiceIt
 
 export default function Services() {
     return (
-        <section id='services' className='flex flex-col gap-10'>
+        <section id='services' className='flex flex-col gap-[60px]'>
             <h2 className='text-3xl md:text-5xl font-bold text-center'>Services</h2>
             <div className='flex flex-col gap-[100px] items-center'>
                 <ServiceItem
