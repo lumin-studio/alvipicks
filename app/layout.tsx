@@ -23,7 +23,7 @@ export default function RootLayout({
         <html lang='en'>
             <body className={`${lato.variable} antialiased`}>
                 <Navbar />
-                <main className='max-w-7xl mx-auto w-full flex flex-col gap-10 md:gap-14 px-6'>{children}</main>
+                <main className='max-w-7xl mx-auto w-full flex flex-col gap-10 md:gap-16 px-6'>{children}</main>
             </body>
         </html>
     );
