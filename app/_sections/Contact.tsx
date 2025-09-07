@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { toast } from 'sonner';
 import { motion, type Variants } from 'framer-motion';
+import { Spinner } from '@/components/ui/shadcn-io/spinner';
 
 // Animation variants
 const fadeInUpVariants: Variants = {
@@ -66,6 +67,8 @@ export function ContactForm() {
         message: '',
     });
 
+    const [isSending, setIsSending] = useState(false);
+
     const handleInputChange = (field: string, value: string) => {
         setFormData((prev) => ({
             ...prev,
@@ -77,7 +80,7 @@ export function ContactForm() {
         e.preventDefault();
 
         // Basic validation
-        if (!formData.name || !formData.email || !formData.message) {
+        if (!formData.name || !formData.email || !formData.message || !formData.serviceType) {
             toast.error('Please fill in all required fields');
             return;
         }
@@ -93,9 +96,6 @@ export function ContactForm() {
             return;
         }
 
-        // Simulate form submission
-        toast.success("Thank you! We'll get back to you within 24 hours.");
-
         // Reset form
         setFormData({
             name: '',
@@ -104,6 +104,41 @@ export function ContactForm() {
             serviceType: '',
             message: '',
         });
+
+        sendEmail();
+    };
+
+    const sendEmail = async () => {
+        try {
+            setIsSending(true);
+            const { name, email, phone, serviceType, message } = formData;
+
+            const response = await fetch('/api/send-email', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    name,
+                    email,
+                    phone,
+                    serviceType,
+                    message,
+                }),
+            });
+
+            if (!response.ok) {
+                const errorData = await response.json();
+                throw new Error(errorData.error || 'Failed to send email');
+            }
+
+            toast.success("Thank you! We'll get back to you within 24 hours.");
+        } catch (error) {
+            console.error('Email sending error:', error);
+            toast.error('Failed to send email. Please try again or contact us directly.');
+        } finally {
+            setIsSending(false);
+        }
     };
 
     return (
@@ -264,11 +299,12 @@ export function ContactForm() {
                                         <label
                                             htmlFor='serviceType'
                                             className='text-sm font-medium text-gray-700 mb-2 block'>
-                                            Service Type
+                                            Service Type *
                                         </label>
                                         <Select
                                             value={formData.serviceType}
-                                            onValueChange={(value) => handleInputChange('serviceType', value)}>
+                                            onValueChange={(value) => handleInputChange('serviceType', value)}
+                                            required>
                                             <SelectTrigger id='serviceType' className='w-full'>
                                                 <SelectValue placeholder='Select a service' />
                                             </SelectTrigger>
@@ -299,9 +335,16 @@ export function ContactForm() {
                                     />
                                 </div>
 
-                                <Button type='submit' className='w-full! bg-primary hover:bg-primary/90'>
-                                    <Send className='h-4 w-4 mr-2' />
-                                    Send Message
+                                <Button
+                                    type='submit'
+                                    className='w-full! bg-primary hover:bg-primary/90'
+                                    disabled={isSending}>
+                                    {isSending ? (
+                                        <Spinner size={16} variant='circle' className='text-white h-4 w-4 mr-2' />
+                                    ) : (
+                                        <Send className='h-4 w-4 mr-2' />
+                                    )}
+                                    {isSending ? 'Sending...' : 'Send Message'}
                                 </Button>
 
                                 <p className='text-xs text-gray-500 text-center'>
