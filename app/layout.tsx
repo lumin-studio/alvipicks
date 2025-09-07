@@ -31,7 +31,7 @@ export default function RootLayout({
                 <Footer />
                 <Toaster position='top-right' richColors />
                 <a
-                    href='https://wa.me/019125944'
+                    href='https://wa.me/0830400545'
                     target='_blank'
                     rel='noopener noreferrer'
                     className='block fixed bottom-7 right-7 z-50'>
