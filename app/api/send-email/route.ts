@@ -64,6 +64,7 @@ export async function POST(request: NextRequest) {
             message,
         };
         adminSendEmail.to = [{ email: adminEmail, name: 'Alvipicks' }];
+        adminSendEmail.replyTo = { email, name };
 
         // Send both emails
         await apiInstance.sendTransacEmail(customerSendEmail);

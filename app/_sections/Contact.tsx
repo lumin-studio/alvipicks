@@ -121,7 +121,7 @@ export function ContactForm() {
                 body: JSON.stringify({
                     name,
                     email,
-                    phone,
+                    phone: phone || 'N/A',
                     serviceType,
                     message,
                 }),
