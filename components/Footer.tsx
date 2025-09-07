@@ -6,13 +6,6 @@ import Image from 'next/image';
 export function Footer() {
     const currentYear = new Date().getFullYear();
 
-    const quickLinks = [
-        { name: 'Services', href: '/#services' },
-        { name: 'How it Works', href: '/#processes' },
-        { name: 'Testimonials', href: '/#testimonials' },
-        { name: 'Contact Us', href: '/#contact' },
-    ];
-
     const support = [{ name: 'Privacy Policy', href: '/privacy-policy' }];
 
     const socialLinks = [
@@ -54,15 +47,30 @@ export function Footer() {
                         <div>
                             <h3 className='text-lg font-semibold mb-6'>Quick Links</h3>
                             <ul className='space-y-3'>
-                                {quickLinks.map((link, index) => (
-                                    <li key={index}>
-                                        <a
-                                            href={link.href}
-                                            className='text-gray-300 hover:text-primary transition-colors'>
-                                            {link.name}
-                                        </a>
-                                    </li>
-                                ))}
+                                <li>
+                                    <a href='/#services' className='text-gray-300 hover:text-primary transition-colors'>
+                                        Services
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href='/#processes'
+                                        className='text-gray-300 hover:text-primary transition-colors'>
+                                        How It Works
+                                    </a>
+                                </li>
+                                <li>
+                                    <a
+                                        href='/#testimonials'
+                                        className='text-gray-300 hover:text-primary transition-colors'>
+                                        Testimonials
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href='/#contact' className='text-gray-300 hover:text-primary transition-colors'>
+                                        Contact Us
+                                    </a>
+                                </li>
                             </ul>
                         </div>
 
@@ -70,14 +78,13 @@ export function Footer() {
                         <div>
                             <h3 className='text-lg font-semibold mb-6'>Support</h3>
                             <ul className='space-y-3'>
-                                {support.map((item, index) => (
+                                <li>
                                     <a
-                                        key={index}
-                                        href={item.href}
+                                        href='/privacy-policy'
                                         className='text-gray-300 hover:text-primary transition-colors'>
-                                        {item.name}
+                                        Privacy Policy
                                     </a>
-                                ))}
+                                </li>
                             </ul>
                         </div>
                     </div>

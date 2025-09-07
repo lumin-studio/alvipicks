@@ -54,7 +54,7 @@ function ProcessItem({ title, description, image }: ProcessItemProps) {
                 height={120}
             />
             <div>
-                <h4 className='text-2xl font-bold text-primary'>{title}</h4>
+                <p className='text-2xl font-bold text-primary'>{title}</p>
                 <p className='text-base md:text-lg mt-4'>{description}</p>
             </div>
         </motion.div>

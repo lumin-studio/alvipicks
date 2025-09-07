@@ -50,7 +50,7 @@ export default function Navbar() {
                 </nav>
 
                 {/* Desktop Contact Button */}
-                <Link href='/#contact'>
+                <Link href='/#contact' aria-label='Contact Us'>
                     <Button size='lg' className='hidden md:block text-white'>
                         Contact Us
                     </Button>
@@ -114,7 +114,7 @@ export default function Navbar() {
 
                     {/* Mobile Contact Button */}
                     <div className='pt-6 border-t border-border'>
-                        <Link href='/#contact'>
+                        <Link href='/#contact' aria-label='Contact Us'>
                             <Button className='w-full text-white' onClick={closeMobileMenu}>
                                 Contact Us
                             </Button>
