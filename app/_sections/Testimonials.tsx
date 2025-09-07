@@ -175,31 +175,31 @@ function TestimonialCard({ name, initials, content }: TestimonialCardProps) {
 export default function Testimonials() {
     const testimonials = [
         {
-            name: 'David Thompson',
+            name: 'Amit Sharma',
             company: 'Local Artisan Crafts',
             role: 'Business Owner',
             rating: 5,
             content:
                 'Being a small business, I was worried about shipping costs and reliability. Alvipicks offers competitive rates and treats my packages with the same care as larger clients. Highly recommended!',
-            initials: 'DT',
+            initials: 'AS',
         },
         {
-            name: 'Jennifer Park',
+            name: "Patrick O'Brien",
             company: 'MediSupply Corp',
             role: 'Logistics Coordinator',
             rating: 5,
             content:
                 'Handling medical supplies requires special care and compliance. Alvipicks expertise in specialized handling and their attention to regulatory requirements has been invaluable to our operations.',
-            initials: 'JP',
+            initials: 'PO',
         },
         {
-            name: 'Robert Wilson',
+            name: "Mary O'Connor",
             company: 'AutoParts Plus',
             role: 'Distribution Manager',
             rating: 5,
             content:
                 'The freight services provided by Alvipicks have streamlined our distribution network. Their route optimization has reduced delivery times by 30% while cutting our shipping costs significantly.',
-            initials: 'RW',
+            initials: 'MO',
         },
     ];
 
