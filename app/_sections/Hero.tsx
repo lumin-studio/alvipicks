@@ -69,11 +69,11 @@ export default function HeroSection() {
             {/* Content */}
             <div className='relative z-20 flex flex-col gap-7 justify-center items-center'>
                 <motion.h1 className='text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold' variants={itemVariants}>
-                    Transport, Clearance & Logistics
+                    Item Transportation, Logistics & Vehicle Transport
                 </motion.h1>
 
                 <motion.p className='text-[14px] sm:text-xl' variants={itemVariants}>
-                    Anything you need, Anything you don&apos;t
+                    Your trusted move, every mile
                 </motion.p>
 
                 <motion.div variants={buttonVariants} className='w-full md:w-auto'>

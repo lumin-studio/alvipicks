@@ -4,6 +4,7 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { Toaster } from 'sonner';
+import Image from 'next/image';
 
 const lato = Lato({
     variable: '--font-lato',
@@ -29,6 +30,13 @@ export default function RootLayout({
                 <main className='max-w-7xl mx-auto w-full flex flex-col gap-10 md:gap-[120px] px-6'>{children}</main>
                 <Footer />
                 <Toaster position='top-right' richColors />
+                <a
+                    href='https://wa.me/019125944'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='block fixed bottom-7 right-7 z-50'>
+                    <Image src='/icons/whatsapp.svg' alt='whatsapp' width={64} height={64} />
+                </a>
             </body>
         </html>
     );

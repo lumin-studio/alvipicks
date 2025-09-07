@@ -31,7 +31,7 @@ export function Footer() {
                             <div className='mb-6'>
                                 <Image src={logoImage} alt='Alvipicks Logo' className='h-12 w-auto filter' />
                             </div>
-                            <p className='text-gray-300 mb-6 leading-relaxed'>Anything you need, Anything you don't.</p>
+                            <p className='text-gray-300 mb-6 leading-relaxed'>Your trusted move, every mile.</p>
 
                             {/* Contact Info */}
                             <div className='space-y-3'>
@@ -90,7 +90,7 @@ export function Footer() {
                     <div className='flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0'>
                         {/* Copyright */}
                         <div className='text-gray-300 text-sm'>
-                            © {currentYear} Alvipicks. All rights reserved. | Powered by excellence in logistics.
+                            © {currentYear} Alvipicks. All rights reserved. | Powered by Excellence in Transport.
                         </div>
 
                         {/* Social Links */}
