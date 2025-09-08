@@ -86,7 +86,7 @@ export default function Navbar() {
                 }`}>
                 <div className='flex flex-col p-6 space-y-4'>
                     <div className='flex justify-between items-center'>
-                        <Link href='/'>
+                        <Link href='/' onClick={closeMobileMenu}>
                             <Image src='/logo.png' alt='Alvipicks logo' width={70} height={70} />
                         </Link>
 
