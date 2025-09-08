@@ -1,4 +1,16 @@
 import Link from 'next/link';
+import type { Viewport, Metadata } from 'next';
+
+export const viewport: Viewport = {
+    width: 'device-width',
+    initialScale: 1,
+};
+
+export const metadata: Metadata = {
+    metadataBase: new URL('https://alvipicks.com/404'),
+    title: '404 - Page Not Found | Alvipicks',
+    description: 'The page you are looking for does not exist.',
+};
 
 export default function Custom404() {
     return (

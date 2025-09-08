@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Lato } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
@@ -12,10 +12,56 @@ const lato = Lato({
     weight: ['300', '400', '700', '900'],
 });
 
+export const viewport: Viewport = {
+    width: 'device-width',
+    initialScale: 1,
+};
+
 export const metadata: Metadata = {
-    title: 'Alvipicks',
+    metadataBase: new URL('https://alvipicks.com'),
+    title: 'Alvipicks | Expert in Item Transportation & Logistics',
     description:
-        'Reliable shipping solutions, comprehensive logistics management, our team is here to help you find the perfect solution.',
+        'Leading logistics provider in Ireland. Fast, reliable logistics solutions with local expertise and global reach. Get your quote today.',
+    keywords: [
+        'logistics',
+        'transport',
+        'transportation',
+        'item transportation',
+        'vehicle transportation',
+        'logistics services',
+        'logistics company',
+        'logistics provider',
+        'logistics solutions',
+        'logistics management',
+        'logistics company in dublin',
+        'logistics company in ireland',
+    ],
+    robots: 'index, follow',
+    openGraph: {
+        title: 'Alvipicks | Expert in Item Transportation & Logistics',
+        siteName: 'Alvipicks',
+        description:
+            'Leading logistics provider in Ireland. Fast, reliable logistics solutions with local expertise and global reach. Get your quote today.',
+        images: '/android-chrome-192x192.png',
+        url: 'https://alvipicks.com',
+        type: 'website',
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Alvipicks | Expert in Item Transportation & Logistics',
+        description:
+            'Leading logistics provider in Ireland. Fast, reliable logistics solutions with local expertise and global reach. Get your quote today.',
+        images: '/android-chrome-192x192.png',
+    },
+    icons: {
+        icon: '/favicon.ico',
+    },
+    alternates: {
+        canonical: 'https://alvipicks.com',
+    },
+    appleWebApp: {
+        title: 'Alvipicks | Expert in Item Transportation & Logistics',
+    },
 };
 
 export default function RootLayout({

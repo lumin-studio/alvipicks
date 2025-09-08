@@ -1,3 +1,57 @@
+import { Viewport, Metadata } from 'next';
+
+export const viewport: Viewport = {
+    width: 'device-width',
+    initialScale: 1,
+};
+
+export const metadata: Metadata = {
+    metadataBase: new URL('https://alvipicks.com/privacy-policy'),
+    title: 'Privacy Policy | Alvipicks',
+    description:
+        'Alvipicks is dedicated to protecting the confidentiality and privacy of information it is entrusted with, and we take the utmost care to ensure that the personal information we obtain from you is not used in a way that you are unaware of or are not agreeable to.',
+    keywords: [
+        'logistics',
+        'transport',
+        'transportation',
+        'item transportation',
+        'vehicle transportation',
+        'logistics services',
+        'logistics company',
+        'logistics provider',
+        'logistics solutions',
+        'logistics management',
+        'logistics company in dublin',
+        'logistics company in ireland',
+    ],
+    robots: 'index, follow',
+    openGraph: {
+        title: 'Privacy Policy | Alvipicks',
+        siteName: 'Alvipicks',
+        description:
+            'Alvipicks is dedicated to protecting the confidentiality and privacy of information it is entrusted with, and we take the utmost care to ensure that the personal information we obtain from you is not used in a way that you are unaware of or are not agreeable to.',
+        images: '/android-chrome-192x192.png',
+        url: 'https://alvipicks.com/privacy-policy',
+        type: 'website',
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Privacy Policy | Alvipicks',
+        description:
+            'Alvipicks is dedicated to protecting the confidentiality and privacy of information it is entrusted with, and we take the utmost care to ensure that the personal information we obtain from you is not used in a way that you are unaware of or are not agreeable to.',
+        images: '/android-chrome-192x192.png',
+    },
+    icons: {
+        icon: '/favicon.ico',
+    },
+    alternates: {
+        canonical: 'https://alvipicks.com/privacy-policy',
+    },
+    appleWebApp: {
+        title: 'Privacy Policy | Alvipicks',
+    },
+};
+
 export default function PrivacyPolicy() {
     return (
         <div className='mt-6 md:mt-12 max-w-4xl mx-auto'>
