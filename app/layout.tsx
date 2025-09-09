@@ -35,6 +35,8 @@ export const metadata: Metadata = {
         'logistics management',
         'logistics company in dublin',
         'logistics company in ireland',
+        'pallet distribution',
+        'man with a van',
     ],
     robots: 'index, follow',
     openGraph: {
