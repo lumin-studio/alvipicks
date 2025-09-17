@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-    metadataBase: new URL('https://alvipicks.com'),
+    metadataBase: new URL('https://www.alvipicks.com'),
     title: 'Alvipicks | Expert in Item Transportation & Logistics',
     description:
         'Leading logistics provider in Ireland. Fast, reliable logistics solutions with local expertise and global reach. Get your quote today.',
@@ -44,8 +44,13 @@ export const metadata: Metadata = {
         siteName: 'Alvipicks',
         description:
             'Leading logistics provider in Ireland. Fast, reliable logistics solutions with local expertise and global reach. Get your quote today.',
-        images: '/android-chrome-192x192.png',
-        url: 'https://alvipicks.com',
+        images: {
+            url: '/opengraph.jpg',
+            width: 1200,
+            height: 661,
+            alt: 'Alvipicks - Expert in Item Transportation & Logistics',
+        },
+        url: 'https://www.alvipicks.com',
         type: 'website',
     },
     twitter: {
@@ -53,13 +58,18 @@ export const metadata: Metadata = {
         title: 'Alvipicks | Expert in Item Transportation & Logistics',
         description:
             'Leading logistics provider in Ireland. Fast, reliable logistics solutions with local expertise and global reach. Get your quote today.',
-        images: '/android-chrome-192x192.png',
+        images: '/opengraph.jpg',
     },
     icons: {
-        icon: '/favicon.ico',
+        icon: [
+            { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+            { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+        ],
+        apple: '/apple-touch-icon.png',
+        shortcut: '/favicon.ico',
     },
     alternates: {
-        canonical: 'https://alvipicks.com',
+        canonical: 'https://www.alvipicks.com',
     },
     appleWebApp: {
         title: 'Alvipicks | Expert in Item Transportation & Logistics',

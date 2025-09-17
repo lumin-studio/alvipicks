@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: ['/api/'],
         },
-        sitemap: 'https://alvipicks.com/sitemap.xml',
+        sitemap: 'https://www.alvipicks.com/sitemap.xml',
     }
 }
