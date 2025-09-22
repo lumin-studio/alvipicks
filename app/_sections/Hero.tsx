@@ -49,11 +49,7 @@ const buttonVariants: Variants = {
 };
 
 // Hero images array
-const heroImages = [
-    { src: '/images/hero1.JPG', alt: 'Transportation Services' },
-    { src: '/images/hero2.PNG', alt: 'Logistics Solutions' },
-    { src: '/images/hero3.PNG', alt: 'Vehicle Transport' },
-];
+const heroImages = [{ src: '/images/hero-1.jpg' }, { src: '/images/hero-2.jpg' }, { src: '/images/hero-3.jpg' }];
 
 // Image transition variants for slide left animation
 const imageVariants = {
@@ -113,10 +109,10 @@ export default function HeroSection() {
                     className='absolute inset-0 z-0'>
                     <Image
                         src={heroImages[currentImageIndex].src}
-                        alt={heroImages[currentImageIndex].alt}
+                        alt={`Hero image ${currentImageIndex + 1}`}
                         fill
                         priority={currentImageIndex === 0}
-                        className={`object-cover rounded-2xl ${currentImageIndex === 1 ? 'object-top' : undefined}`}
+                        className={`object-cover rounded-2xl`}
                         sizes='100vw'
                         quality={90}
                     />
