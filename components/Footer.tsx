@@ -4,8 +4,6 @@ import logoImage from '@/public/logo.png';
 import Image from 'next/image';
 
 export function Footer() {
-    const currentYear = new Date().getFullYear();
-
     const support = [{ name: 'Privacy Policy', href: '/privacy-policy' }];
 
     const socialLinks = [
@@ -97,7 +95,23 @@ export function Footer() {
                     <div className='flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0'>
                         {/* Copyright */}
                         <div className='text-gray-300 text-sm'>
-                            © {currentYear} Alvipicks. All rights reserved. | Powered by Excellence in Transport.
+                            © 2025 Alvipicks. All rights reserved. | Powered by Excellence in Transport.
+                            <a
+                                href='https://www.luminstudio.io/'
+                                target='_blank'
+                                rel='noopener noreferrer'
+                                aria-label='Website designed and developed by Lumin Studio'
+                                className='text-gray-300 hover:text-primary transition-colors flex items-center gap-1'>
+                                Web Design by Lumin Studio
+                                <svg className='w-3 h-3' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+                                    <path
+                                        strokeLinecap='round'
+                                        strokeLinejoin='round'
+                                        strokeWidth={2}
+                                        d='M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14'
+                                    />
+                                </svg>
+                            </a>
                         </div>
 
                         {/* Social Links */}
