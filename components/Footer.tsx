@@ -99,7 +99,7 @@ export function Footer() {
                             <a
                                 href='https://www.luminstudio.io/'
                                 target='_blank'
-                                rel='noopener noreferrer'
+                                rel='noopener'
                                 aria-label='Website designed and developed by Lumin Studio'
                                 className='text-gray-300 hover:text-primary transition-colors flex items-center gap-1'>
                                 Web Design by Lumin Studio
