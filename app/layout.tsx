@@ -89,7 +89,7 @@ export default function RootLayout({
                 <Footer />
                 <Toaster position='top-right' richColors />
                 <a
-                    href='https://wa.me/353830400545'
+                    href='https://wa.me/message/TICAF322NACOA1'
                     target='_blank'
                     rel='noopener noreferrer'
                     className='block fixed bottom-7 right-7 z-50'>
